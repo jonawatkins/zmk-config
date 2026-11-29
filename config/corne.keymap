@@ -24,6 +24,16 @@
             key-positions = <23 22>;
             layers = <0>;
         };
+
+        surf_reset {
+            bindings = <&surf_reset>;
+            key-positions = <17 16 15>;
+        };
+
+        surf_reset_level {
+            bindings = <&surf_reset_level>;
+            key-positions = <27 28 29>;
+        };
     };
 
     macros {
@@ -32,6 +42,20 @@
             #binding-cells = <0>;
             bindings = <&none &kp AT &kp R &kp C &kp H &kp I &kp E &kp DLLR &kp U &kp D &kp N0 &kp LS(R) &kp EXCL &kp V &kp N3 &kp R &kp N5 &kp N3 &kp N8 &kp N7>;
             label = "WPW";
+        };
+
+        surf_reset: surf_reset {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&none &kp Y &kp EXCL &kp R>;
+            label = "SURF_RESET";
+        };
+
+        surf_reset_level: surf_reset_level {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&none &kp Y &kp EXCL &kp R &kp S>;
+            label = "SURF_RESET_LEVEL";
         };
     };
 
